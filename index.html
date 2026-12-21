@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Tecnico Timer</title>
+  <meta name="description" content="Tecnico Timer: giornata di lavoro, straordinari fuori orario e quanto valgono, con le domande «stai ancora lavorando?». Database su GitHub.">
+  <meta name="theme-color" content="#f2f4f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Tecnico Timer">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="stylesheet" href="app.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="barra">
+    <div class="barra-titolo">
+      <img src="icons/icon-192.png" alt="" width="28" height="28">
+      <span>Tecnico Timer</span>
+    </div>
+    <button id="stato-sync" class="stato-sync grigio" type="button"><span class="pallino" aria-hidden="true"></span><span>…</span></button>
+    <button id="impostazioni" class="tondo" type="button" aria-label="Impostazioni"></button>
+  </header>
+  <main>
+    <section id="schermata-timer" class="schermata" aria-label="Oggi"></section>
+    <section id="schermata-calendario" class="schermata" aria-label="Calendario" hidden></section>
+    <section id="schermata-resoconti" class="schermata" aria-label="Resoconti" hidden></section>
+    <noscript><p class="errore-avvio">Tecnico Timer ha bisogno di JavaScript.</p></noscript>
+  </main>
+  <nav id="schede" class="schede" aria-label="Sezioni"></nav>
+</body>
+</html>
